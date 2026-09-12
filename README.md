@@ -1,5 +1,5 @@
 ### Hi there 
 
-![KKTRKKT's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=KKTRKKT&count_private=true&show_icons=true&theme=github_dark)
+[![KKTRKKT's GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=KKTRKKT&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
 
 - 📫 How to reach me: paulhana6006@gmail.com
