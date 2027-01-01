@@ -16,7 +16,6 @@ AI 워크플로우를 개발 과정에 통합해 데이터 정합성이 지켜�
 | :--- | :--- | :--- | :--- |
 | **런크크** *(Private)* | 2026.10 – 2026.11<br>**Google Play 출시** · 비공개 테스트 33명 | PM · 백엔드(Java 21/Spring Boot 3.5) · 안드로이드(Kotlin/Compose) · 인프라<br>• 실시간 1:1 배틀런 동시 매칭 경쟁 상태를 **Redis Lua 스크립트**로 원자적 처리<br>• 단일 EC2 내 운영/개발 환경 격리, GitLab CI/CD, 일일 백업 및 Prometheus/Grafana 구축 | [Google Play](https://play.google.com/store/apps/details?id=com.a207.runkk) |
 | **COIP** *(Private)* | 2026.05 – 2026.08<br>**SSAFY 최우수상** | PM · 백엔드(Django 5.2/DRF/Channels) · 프론트<br>• Upbit 실시간 시세 기반 모의투자·자동매매·백테스트 구현<br>• **DB 락·단일 트랜잭션** 기반 주문/킬스위치 정합성, Decimal 거래량 정밀도 검증, **ECC AI 하네스** 팀 워크플로우 설계 | [Live Service](https://coip.kktrkkt.dev) |
-| **커미조아 품질 전산화** *(Private)* | 2025.05 – 2025.07<br>기업 SI 대표 프로젝트 | 초기 세팅 · DB/도메인 단독 설계 · 개발(Java/Spring Boot/JPA/QueryDSL)<br>• 종이/엑셀 4단계 수기 관리대장 10종을 단일 도메인 1단계 입력으로 통합<br>• 1일 이상 소요되던 월간 통계 취합을 **QueryDSL 동적 집계 대시보드**로 자동화 | [Portfolio](https://portfolio.kktrkkt.dev/) |
 
 ---
 
